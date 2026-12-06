@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow">
+<title>Speaker Photo Tool · TEDxShebeenElkom</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap">
+<style>
+:root{--red:#EB0028;--ink:#111;--mute:#6d6868;--line:#e7e3e3;--soft:#f6f3f3;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--soft);color:var(--ink);font-size:15px;line-height:1.5;padding:28px max(16px,env(safe-area-inset-right,0px)) 60px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+h1{font-size:clamp(28px,4vw,40px);font-weight:900;letter-spacing:-.04em;line-height:1}
+h1 span{color:var(--red)}
+.sub{color:var(--mute);margin:8px 0 26px;max-width:62ch}
+.cols{display:grid;grid-template-columns:1fr 340px;gap:22px;align-items:start}
+@media (max-width:820px){.cols{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}
+.step{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.drop{border:2px dashed #d5cfcf;border-radius:14px;padding:26px;text-align:center;cursor:pointer;color:var(--mute)}
+.drop:hover,.drop.over{border-color:var(--red);color:var(--ink)}
+.drop b{display:block;color:var(--ink);font-size:16px}
+.stage{position:relative;width:100%;max-width:440px;aspect-ratio:1;margin:18px auto 0;border-radius:16px;overflow:hidden;background:repeating-conic-gradient(#f1eded 0 25%,#fff 0 50%) 0 0/22px 22px;touch-action:none;cursor:grab;border:1px solid var(--line)}
+.stage:active{cursor:grabbing}
+.stage canvas{width:100%;height:100%;display:block}
+.guide{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(235,0,40,.7);pointer-events:none}
+label{display:block;font-weight:700;font-size:13px;margin:14px 0 6px}
+input[type=text],input[type=number]{width:100%;font:inherit;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus{outline:2px solid var(--red);outline-offset:1px;border-color:transparent}
+input[type=range]{width:100%;accent-color:var(--red)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.seg{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-weight:700;font-size:13px;padding:8px 14px;border:0;background:#fff;cursor:pointer;color:var(--ink)}
+.seg button.on{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:800;border-radius:999px;padding:12px 20px;border:2px solid var(--ink);background:#fff;cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn[disabled]{opacity:.4;pointer-events:none}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.warn{font-size:13px;color:#a4001c;margin-top:8px;font-weight:600}
+/* live card preview, same look as the site */
+.card{background:#fff;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line);max-width:300px;margin:0 auto}
+.card .ph{position:relative;aspect-ratio:1;overflow:hidden;background:#fff}
+.card .ph::before{content:"";position:absolute;left:50%;top:56%;width:82%;aspect-ratio:1;border-radius:50%;background:var(--red);transform:translate(-50%,-50%)}
+.card .ph img{position:absolute;left:5%;bottom:0;width:90%;height:auto}
+.card.photo .ph img{left:9%;top:15%;bottom:auto;width:82%;border-radius:50%;box-shadow:0 0 0 6px var(--red)}
+.card .num{position:absolute;top:12px;left:12px;font-weight:900;font-size:14px;z-index:3;background:#fff;border-radius:999px;padding:4px 10px;line-height:1.2}
+.card .num::before{content:"SPEAKER ";font-weight:700;letter-spacing:.18em;font-size:10px;color:var(--mute)}
+.card .tx{padding:16px 18px 20px}
+.card h3{font-weight:900;letter-spacing:-.035em;line-height:1;font-size:22px;margin-bottom:8px}
+.card p{font-size:13px;line-height:1.45;color:var(--mute)}
+pre{background:#111;color:#f3f0f0;border-radius:12px;padding:14px;font-size:12.5px;line-height:1.5;overflow-x:auto;white-space:pre;margin-top:10px}
+ol.how{padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+ol.how a{color:var(--red);font-weight:700}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-bottom:6px}
+.top a{color:var(--ink);font-weight:700;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><h1>Speaker <span>photo</span> tool</h1><a href="./">← Back to the site</a></div>
+  <p class="sub">Turns any speaker photo into the exact square the website uses, and writes the lines to paste into speakers.js. Nothing is uploaded anywhere: the photo stays on this device.</p>
+
+  <div class="cols">
+    <div class="panel">
+      <div class="step">1 · Choose the photo</div>
+      <div class="drop" id="drop" role="button" tabindex="0"><b>Tap to choose a photo</b>or drop it here · PNG with a removed background looks best</div>
+      <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+      <div id="warn" class="warn" hidden></div>
+
+      <div class="step" style="margin-top:22px">2 · Line it up</div>
+      <div class="row">
+        <div class="seg" role="group" aria-label="Photo type">
+          <button type="button" id="mCut" class="on">Background removed</button>
+          <button type="button" id="mPhoto">Normal photo</button>
+        </div>
+        <button type="button" class="btn" id="fit" style="padding:8px 14px;font-size:13px">Auto fit</button>
+      </div>
+      <div class="stage" id="stage"><canvas id="cv" width="800" height="800"></canvas><div class="guide" id="guide" hidden></div></div>
+      <label for="zoom">Zoom</label>
+      <input type="range" id="zoom" min="20" max="300" value="100">
+      <p class="note">Drag the photo to move it. For a cut-out, keep the head near the top and the body touching the bottom edge. For a normal photo, only what is inside the dashed circle shows on the site.</p>
+    </div>
+
+    <div class="panel">
+      <div class="step">3 · Speaker details</div>
+      <div class="row" style="flex-wrap:nowrap">
+        <div style="width:90px"><label for="num">Number</label><input type="number" id="num" min="1" max="30" value="5"></div>
+        <div style="flex:1;min-width:0"><label for="name">Name</label><input type="text" id="name" placeholder="Ahmed Hisham" maxlength="40"></div>
+      </div>
+      <label for="title">Title (one line)</label>
+      <input type="text" id="title" placeholder="Founder · What they are known for" maxlength="110">
+
+      <div class="step" style="margin-top:22px">Preview</div>
+      <article class="card" id="card"><div class="ph"><div class="num" id="pNum">05</div><img id="pImg" alt=""></div><div class="tx"><h3 id="pName">Speaker name</h3><p id="pTitle">Title</p></div></article>
+
+      <div class="step" style="margin-top:22px">4 · Save and publish</div>
+      <div class="row"><button type="button" class="btn red" id="dl" disabled>Download photo</button><button type="button" class="btn" id="cp" disabled>Copy the lines</button></div>
+      <pre id="code">Choose a photo first.</pre>
+      <ol class="how" style="margin-top:14px">
+        <li><a id="upLink" href="#" target="_blank" rel="noopener noreferrer">Open the assets folder upload</a>, drop the downloaded file, then “Commit changes”.</li>
+        <li><a id="edLink" href="#" target="_blank" rel="noopener noreferrer">Open speakers.js</a>, paste the lines before <b>];</b> and “Commit changes”.</li>
+        <li>Wait one or two minutes, then refresh the site.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+<script src="speaker-photo.js"></script>
+</body>
+</html>
