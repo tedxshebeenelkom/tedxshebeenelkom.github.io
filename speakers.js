@@ -40,6 +40,13 @@ window.SPEAKERS = [
     title: "Content Creator · Content creation trainer & pharmacy student",
     photo: "assets/menna.webp",
     cutout: true
+  },
+  {
+    num: "05",
+    name: "Yasmin El‑Sheikh",
+    title: "Talent Acquisition Leader & Content Creator · Founder of Unghosted by Yasmin",
+    photo: "assets/05-yasmin-el-sheikh.webp",
+    cutout: true
   }
 ];
 

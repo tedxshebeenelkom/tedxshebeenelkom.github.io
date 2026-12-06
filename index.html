@@ -245,6 +245,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .tl span{color:var(--mute);font-size:15px}
 @media (max-width:860px){.day .wrap{grid-template-columns:1fr}}
 
+/* partners */
+.partners{background:var(--soft);padding-block:clamp(64px,8vw,104px)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+@media (max-width:860px){.pgrid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.pcard{border-radius:18px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 18px 40px -28px rgba(17,17,17,.5);border:1px solid var(--line);transition:transform .25s ease,box-shadow .25s ease;background:#fff;min-width:0}
+.pcard:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 26px 50px -28px rgba(17,17,17,.55)}
+.pcard img{width:100%;height:100%;object-fit:cover}
+.partners .sec-head{margin-bottom:0}
+
 /* faq */
 .faq .wrap{max-width:900px}
 .faq .h2{margin-bottom:36px}
@@ -309,6 +318,7 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
       <li><a href="#speakers">Speakers</a></li>
       <li><a href="#tickets">Tickets</a></li>
       <li><a href="#how">How it works</a></li>
+      <li><a href="#partners">Partners</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
     <a class="btn btn-red js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Get tickets</a>
@@ -459,6 +469,21 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
       <li><strong>Session 3</strong><span>The final talks</span></li>
       <li class="k"><strong>Closing</strong><span>Thank-yous and the group photo</span></li>
     </ol>
+  </div>
+</section>
+
+<section class="partners" id="partners">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="kick">Our partners</div><h2 class="h2">Backing the <span class="r">turn.</span></h2></div>
+      <p>Turning Point is made possible by partners who believe in ideas worth spreading in Shebeen Elkom.</p>
+    </div>
+    <div class="pgrid reveal">
+      <div class="pcard"><img src="assets/partners/eau.webp" alt="EAU natural drinking water" width="900" height="600" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/panda.webp" alt="Panda" width="900" height="600" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/instant.webp" alt="Instant" width="900" height="600" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/elsheikh.webp" alt="Elsheikh Studio" width="900" height="600" decoding="async"></div>
+    </div>
   </div>
 </section>
 
