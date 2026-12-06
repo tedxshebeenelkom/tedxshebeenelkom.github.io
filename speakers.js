@@ -47,6 +47,13 @@ window.SPEAKERS = [
     title: "Talent Acquisition Leader & Content Creator · Founder of Unghosted by Yasmin",
     photo: "assets/05-yasmin-el-sheikh.webp",
     cutout: true
+  },
+  {
+    num: "06",
+    name: "Sham Al‑Zahabi",
+    title: "Chemist & Founder of DAO Clinics · Music producer & pianist",
+    photo: "assets/06-sham-al-zahabi.webp",
+    cutout: true
   }
 ];
 
