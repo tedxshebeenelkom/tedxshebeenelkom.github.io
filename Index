@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>TEDxShebeenElkom · Turning Point</title>
+<meta name="description" content="Turning Point — TEDxShebeenElkom. Friday 18 December 2026, Shebeen Elkom. 14 speakers, 500 seats, one stage. Get your ticket.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Turning Point · TEDxShebeenElkom">
+<meta property="og:description" content="Friday 18 December 2026 · Shebeen Elkom. 14 speakers. One stage. It's your turn.">
+<meta property="og:image" content="https://tedxshebeenelkom.github.io/assets/og.jpg">
+<meta property="og:url" content="https://tedxshebeenelkom.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap">
+<style>
+:root{
+  --red:#EB0028; --red-d:#B8001F; --ink:#111111; --ink2:#2a2a2a; --mute:#6d6868; --line:#e7e3e3;
+  --soft:#f6f3f3; --paper:#ffffff; --night:#0e0e0e;
+  --max:1180px;
+  color-scheme: light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(20px, env(safe-area-inset-left,0px));padding-right:max(20px, env(safe-area-inset-right,0px))}
+.kick{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.h2{font-weight:900;letter-spacing:-.045em;line-height:.95;font-size:clamp(38px,6vw,72px);text-wrap:balance}
+.h2 .r{color:var(--red)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--ink2);max-width:60ch}
+section{padding-block:clamp(72px,10vw,128px)}
+
+/* logo */
+.logo{display:inline-flex;align-items:flex-end;gap:.18em;text-decoration:none;line-height:1}
+.logo svg{height:var(--cap,20px);width:auto;display:block}
+.logo span{font-weight:300;font-size:calc(var(--cap,20px)/.727);line-height:.8;letter-spacing:-.01em;color:var(--ink);transform:translateY(.02em)}
+.logo.w span{color:#fff}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.6em;font-weight:800;font-size:16px;letter-spacing:-.005em;text-decoration:none;border-radius:999px;padding:16px 28px;transition:transform .15s ease,background .15s ease,box-shadow .15s ease,color .15s ease;white-space:nowrap;border:2px solid transparent;cursor:pointer}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 28px -10px rgba(235,0,40,.55)}
+.btn-red:hover{background:var(--red-d);transform:translateY(-2px)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn .arr{transition:transform .15s ease}
+.btn:hover .arr{transform:translateX(4px)}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.scrolled{border-bottom-color:var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#fff;z-index:60}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.nav ul{display:flex;gap:30px;list-style:none}
+.nav ul a{text-decoration:none;font-size:14px;font-weight:600;color:var(--ink2)}
+.nav ul a:hover{color:var(--red)}
+.nav .btn{padding:11px 20px;font-size:14px}
+@media (max-width:860px){.nav ul{display:none}}
+@media (max-width:420px){.nav .logo{--cap:14px!important}.nav .btn{padding:10px 16px}}
+
+/* hero */
+.hero{position:relative;padding-block:clamp(40px,7vw,90px) clamp(56px,8vw,100px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;position:relative;z-index:2}
+.hero .date{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
+.hero .date i{width:6px;height:6px;border-radius:50%;background:var(--red);display:inline-block}
+.hero h1{font-weight:900;letter-spacing:-.06em;line-height:.84;font-size:clamp(58px,10.2vw,150px);margin:22px 0 26px}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 span b{display:block;font-weight:inherit;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 span:nth-child(2) b{animation-delay:.12s}
+.hero h1 .r{color:var(--red)}
+@keyframes rise{to{transform:none}}
+.hero .lead{margin-bottom:34px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.disc{position:relative;aspect-ratio:1;width:100%;max-width:520px;justify-self:end}
+.disc svg{position:absolute;inset:-14%;width:128%;height:128%;overflow:visible;animation:spin 70s linear infinite;transform-origin:50% 50%}
+.disc .core{position:absolute;inset:0;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;animation:pop 1s cubic-bezier(.2,.9,.25,1.15) .15s both}
+.disc .core p{color:#fff;font-weight:900;letter-spacing:-.05em;line-height:.86;font-size:clamp(44px,6.4vw,92px);text-align:left}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+.hero .rail{position:absolute;left:max(10px, calc(50% - 630px));top:0;bottom:46px;width:2px;background:var(--ink);z-index:1;opacity:.9}
+.hero .rail::after{content:"";position:absolute;left:0;bottom:0;width:min(46vw,560px);height:2px;background:var(--ink)}
+.hero .rail::before{content:"";position:absolute;left:-7px;top:-2px;width:16px;height:16px;border-radius:50%;background:var(--red)}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .disc{max-width:300px;justify-self:center;margin-top:18px}
+  .hero .rail{display:none}
+}
+
+/* marquee */
+.marq-wrap{overflow:hidden;padding-block:14px 26px;margin-top:-14px}
+.marq{background:var(--red);color:#fff;overflow:hidden;transform:rotate(-1.4deg);margin:0 -20px;position:relative;z-index:3;box-shadow:0 18px 40px -24px rgba(235,0,40,.7)}
+.marq .track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marq span{font-weight:900;letter-spacing:-.02em;text-transform:uppercase;font-size:clamp(20px,2.6vw,32px);padding:14px 0;white-space:nowrap;display:flex;align-items:center}
+.marq span i{display:inline-block;width:.42em;height:.42em;border-radius:50%;background:#fff;margin:0 .8em}
+.marq span em{font-style:normal;color:var(--night)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* facts strip */
+.facts{background:var(--night);color:#fff;padding-block:0}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:26px 22px;border-left:1px solid rgba(255,255,255,.12)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font-size:11px;font-weight:700;letter-spacing:.22em;color:#9a9494;text-transform:uppercase;margin-bottom:6px}
+.fact span{font-size:clamp(17px,1.8vw,21px);font-weight:800;letter-spacing:-.02em}
+.fact small{display:block;color:#9a9494;font-size:13px;margin-top:2px}
+@media (max-width:760px){.facts .wrap{grid-template-columns:1fr 1fr}.fact{padding:20px 14px}.fact:nth-child(3){border-left:0;padding-left:0}.fact:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}}
+
+/* early bird bar */
+.eb{background:var(--ink);color:#fff;border-top:1px solid rgba(255,255,255,.08)}
+.eb .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;padding-block:14px}
+.eb p{font-weight:600;font-size:15px}
+.eb p b{font-weight:900;color:#fff;background:var(--red);padding:2px 8px;border-radius:6px;margin-right:6px}
+.eb .cd{display:flex;gap:8px;font-variant-numeric:tabular-nums}
+.eb .cd span{background:rgba(255,255,255,.1);border-radius:8px;padding:6px 10px;font-weight:800;font-size:14px;min-width:52px;text-align:center}
+.eb a{color:#fff;font-weight:800;font-size:14px;text-underline-offset:3px}
+
+/* theme */
+.theme .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);align-items:start}
+.theme .big{font-weight:900;letter-spacing:-.05em;line-height:.92;font-size:clamp(40px,5.6vw,76px)}
+.theme .big .r{color:var(--red)}
+.theme p+p{margin-top:18px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:36px}
+.pillars div{background:#fff;padding:22px}
+.pillars b{display:block;font-size:40px;font-weight:900;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.pillars div:first-child b{color:var(--red)}
+.pillars span{font-size:14px;color:var(--mute);font-weight:600}
+@media (max-width:860px){.theme .wrap{grid-template-columns:1fr}}
+@media (max-width:420px){.pillars div{padding:16px}.pillars b{font-size:30px}}
+
+/* speakers */
+.speakers{background:var(--soft)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.sec-head .kick{margin-bottom:14px}
+.sec-head p{max-width:42ch;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media (max-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:720px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.card{background:#fff;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line);min-width:0;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.card.live:hover{transform:translateY(-6px);box-shadow:0 26px 50px -30px rgba(17,17,17,.45)}
+.card .ph{position:relative;aspect-ratio:1;overflow:hidden;background:#fff}
+.card .ph::before{content:"";position:absolute;left:50%;top:56%;width:82%;aspect-ratio:1;border-radius:50%;background:var(--red);transform:translate(-50%,-50%);transition:transform .35s ease}
+.card.live:hover .ph::before{transform:translate(-50%,-50%) scale(1.06)}
+.card .ph img{position:absolute;left:5%;bottom:0;width:90%;height:auto;transform:translateY(12%);opacity:0;transition:transform .8s cubic-bezier(.2,.8,.2,1) .1s,opacity .6s ease .1s}
+.card.in .ph img{transform:none;opacity:1}
+.card.photo .ph img{left:9%;top:15%;bottom:auto;width:82%;aspect-ratio:1;height:auto;object-fit:cover;object-position:50% 20%;border-radius:50%;box-shadow:0 0 0 6px var(--red)}
+.card .num{position:absolute;top:12px;left:12px;font-weight:900;font-size:14px;letter-spacing:-.02em;z-index:3;background:#fff;border-radius:999px;padding:4px 10px;line-height:1.2}
+.card.next .num{background:var(--night)}
+.card.soon .num{background:transparent}
+.card .num::before{content:"SPEAKER ";font-weight:700;letter-spacing:.18em;font-size:10px;color:var(--mute);margin-right:2px}
+.card .tx{padding:16px 18px 20px}
+.card h3{font-weight:900;letter-spacing:-.035em;line-height:1;font-size:clamp(19px,2vw,24px);margin-bottom:8px;overflow-wrap:anywhere}
+.card p{font-size:13px;line-height:1.45;color:var(--mute);font-weight:500}
+.card.soon{background:#fff;border:1.5px dashed #d9d3d3}
+.card.soon .ph{background:transparent}
+.card.soon .ph::before{background:var(--soft)}
+.card.soon .q{position:absolute;inset:0;top:12%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:clamp(72px,9vw,120px);color:#d9d3d3;letter-spacing:-.05em}
+.card.soon h3,.card.soon p{color:#b9b2b2}
+.card.next{background:var(--night);border:1.5px solid var(--night);color:#fff}
+.card.next .ph{background:transparent}
+.card.next .ph::before{background:transparent;border:2px dashed rgba(255,255,255,.28);animation:spinc 26s linear infinite}
+@keyframes spinc{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+.card.next .q{color:var(--red);animation:beat 1.8s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.card.next h3{color:#fff}
+.card.next p{color:#9a9494}
+.card.next .num::before{color:#8d8787}
+.card.next .badge{position:absolute;top:12px;right:12px;z-index:2;background:var(--red);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:5px 9px;border-radius:999px;text-transform:uppercase}
+.card.cta{grid-column:span 2;background:var(--red);border-color:var(--red);color:#fff;justify-content:space-between;padding:28px;overflow:hidden}
+.card.cta::after{content:"";position:absolute;right:-90px;bottom:-90px;width:300px;height:300px;border-radius:50%;border:2px solid rgba(255,255,255,.35);box-shadow:0 0 0 26px rgba(255,255,255,.08),0 0 0 54px rgba(255,255,255,.06)}
+.card.cta .kick{color:#fff;opacity:.85}
+.card.cta h3{font-size:clamp(30px,3.6vw,48px);line-height:.92;margin:14px 0 22px;position:relative;z-index:1}
+.card.cta .btn{background:#fff;color:var(--red);align-self:flex-start;position:relative;z-index:1}
+.card.cta .btn:hover{background:var(--ink);color:#fff}
+@media (max-width:1020px){.card.cta{grid-column:span 1}.card.cta h3{font-size:30px}}
+@media (max-width:720px){.card.cta{grid-column:span 2}}
+@media (max-width:720px){.card .ph img{left:12%;width:76%}.card.photo .ph img{left:9%;width:82%}.card.next .badge{top:auto;bottom:10px;right:10px}}
+.follow{margin-top:34px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:var(--ink2);font-weight:600}
+.follow a{font-weight:800;color:var(--red);text-decoration:none}
+@media (max-width:420px){.card .tx{padding:12px 12px 16px}.card p{font-size:12px}.card.cta{padding:22px}}
+
+/* tickets */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+@media (max-width:860px){.tiers{grid-template-columns:1fr}}
+.tier{border:1.5px solid var(--line);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;gap:14px;position:relative;background:#fff;min-width:0;transition:transform .2s ease,box-shadow .2s ease}
+.tier:hover{transform:translateY(-4px);box-shadow:0 24px 46px -30px rgba(17,17,17,.4)}
+.tier h3{font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.tier .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.tier .price b{font-size:56px;font-weight:900;letter-spacing:-.05em;line-height:1}
+.tier .price span,.tier .price s{font-weight:700;color:var(--mute);font-size:15px}
+.tier ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--ink2);flex:1}
+.tier li{padding-left:20px;position:relative}
+.tier li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--red)}
+.tier .btn{justify-content:center;padding:14px 20px}
+.tier.hot{background:var(--night);border-color:var(--night);color:#fff}
+.tier.hot ul{color:#d6d2d2}
+.tier.hot .price span{color:#9a9494}
+.tier .tag{position:absolute;top:-12px;right:20px;background:var(--red);color:#fff;font-size:11px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;text-transform:uppercase}
+.tier .tag.dark{background:var(--ink)}
+.tier.off{opacity:.45}
+.tier.off .btn{pointer-events:none}
+.pay{margin-top:22px;display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+@media (max-width:860px){.pay{grid-template-columns:1fr}}
+.pay>div{border-radius:18px;padding:20px 22px;min-width:0}
+.pay .safe{background:var(--soft);border:1.5px solid var(--line)}
+.pay .safe .no{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font-size:clamp(22px,3vw,30px);font-weight:900;letter-spacing:-.02em;margin:4px 0 4px;font-variant-numeric:tabular-nums}
+.pay .safe p{font-size:14px;color:var(--ink2)}
+.pay .safe .lbl{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.pay .rules{border:1.5px solid var(--line);font-size:14px;color:var(--mute);display:flex;flex-direction:column;gap:8px;justify-content:center}
+.pay .rules b{color:var(--ink)}
+.copy{font:inherit;font-size:12px;font-weight:800;letter-spacing:0;border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:4px 12px;cursor:pointer;color:var(--ink)}
+.copy:hover{background:var(--ink);color:#fff}
+
+/* steps */
+.how{background:var(--night);color:#fff}
+.how .h2{color:#fff}
+.how .sec-head p{color:#bdb7b7}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:rgba(255,255,255,.16)}
+.step{position:relative;padding-right:26px}
+.step .n{width:56px;height:56px;border-radius:50%;border:2px solid var(--red);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;background:var(--night);position:relative;margin-bottom:22px}
+.step:last-child .n{background:var(--red)}
+.step h3{font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
+.step p{color:#bdb7b7;font-size:15px}
+@media (max-width:860px){
+  .steps{grid-template-columns:1fr;gap:28px}
+  .steps::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .step{display:grid;grid-template-columns:56px 1fr;column-gap:20px;padding-right:0}
+  .step .n{margin-bottom:0;grid-row:span 2}
+}
+
+/* day */
+.day .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,90px)}
+.tl{list-style:none;border-left:2px solid var(--ink);margin-top:8px}
+.tl li{position:relative;padding:0 0 26px 28px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--red)}
+.tl li.k::before{background:var(--red)}
+.tl strong{font-weight:900;font-size:20px;letter-spacing:-.02em;display:block}
+.tl span{color:var(--mute);font-size:15px}
+@media (max-width:860px){.day .wrap{grid-template-columns:1fr}}
+
+/* faq */
+.faq .wrap{max-width:900px}
+.faq .h2{margin-bottom:36px}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:800;font-size:18px;letter-spacing:-.015em;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-7px;background:linear-gradient(var(--red),var(--red)) center/14px 2px no-repeat,linear-gradient(var(--red),var(--red)) center/2px 14px no-repeat;transition:transform .2s}
+summary:hover{color:var(--red)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--ink2);max-width:70ch}
+details a{color:var(--red);font-weight:700}
+
+/* final cta */
+.final{background:var(--red);color:#fff;text-align:left;position:relative;overflow:hidden}
+.final .h2{color:#fff;font-size:clamp(48px,9vw,128px);line-height:.86}
+.final p{margin:22px 0 34px;font-size:18px;font-weight:600;max-width:46ch}
+.final .btn{background:#fff;color:var(--red)}
+.final .btn:hover{background:var(--ink);color:#fff}
+.final svg{position:absolute;right:-12%;top:50%;width:min(70vw,760px);height:auto;opacity:.22;pointer-events:none;transform:translateY(-50%);animation:spin2 90s linear infinite}
+@keyframes spin2{from{transform:translateY(-50%) rotate(0)}to{transform:translateY(-50%) rotate(360deg)}}
+
+/* about + footer */
+.about{background:var(--soft);padding-block:56px}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about h4{font-size:12px;letter-spacing:.2em;font-weight:800;text-transform:uppercase;margin-bottom:10px}
+.about p{font-size:14px;color:var(--mute)}
+@media (max-width:760px){.about .wrap{grid-template-columns:1fr}}
+footer{background:var(--night);color:#bdb7b7;padding-block:40px calc(40px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:600;font-size:14px;color:#fff}
+footer a:hover{color:var(--red)}
+footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8px}
+
+/* mobile sticky cta */
+.mcta{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:12px max(16px, env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left,0px));background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:none;transform:translateY(110%);transition:transform .25s ease}
+.mcta.show{transform:none}
+.mcta .btn{width:100%;justify-content:center}
+@media (max-width:860px){.mcta{display:block}}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.noscript .reveal{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal,.card .ph img{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+  .disc svg,.marq .track,.final svg,.card.next .ph::before,.card.next .q,.disc .core,.hero h1 span b{animation:none}
+  .hero h1 span b{transform:none}
+}
+</style>
+</head>
+<body class="noscript">
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="TEDxShebeenElkom home" style="--cap:17px">
+      <svg viewBox="0 0 1005 293" aria-hidden="true"><path fill="#EB0028" fill-rule="evenodd" d="M0,0 H262 V72 H180 V293 H80 V72 H0 Z M272,0 H522 V72 H365 V112 H505 V183 H365 V221 H522 V293 H272 Z M538,0 H682 C772,0 824,58 824,146.5 C824,235 772,293 682,293 H538 Z M628,72 H672 C714,72 735,99 735,146.5 C735,194 714,221 672,221 H628 Z"/><path fill="#EB0028" d="M842,0 H901 L1005,183 H946 Z M946,0 H1005 L901,183 H842 Z"/></svg>
+      <span>ShebeenElkom</span>
+    </a>
+    <ul>
+      <li><a href="#speakers">Speakers</a></li>
+      <li><a href="#tickets">Tickets</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-red js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Get tickets</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="rail" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="date"><span>Fri 18 Dec 2026</span><i></i><span>Shebeen Elkom</span></div>
+      <h1><span><b>TURNING</b></span><span class="r"><b>POINT.</b></span></h1>
+      <p class="lead">An afternoon of ideas about the moments that change everything: the decision, the setback, the second chance. Fourteen speakers. One stage. And a seat with your name on it.</p>
+      <div class="ctas">
+        <a class="btn btn-red js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Get your ticket <span class="arr">→</span></a>
+        <a class="btn btn-line" href="#speakers">Meet the speakers</a>
+      </div>
+    </div>
+    <div class="disc" aria-hidden="true">
+      <svg viewBox="-60 -60 720 720" id="arcs"></svg>
+      <div class="core"><p>IT'S<br>YOUR<br>TURN.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="marq-wrap" aria-hidden="true">
+  <div class="marq"><div class="track" id="track"></div></div>
+</div>
+
+<section class="facts" aria-label="Event details">
+  <div class="wrap">
+    <div class="fact"><b>Date</b><span>Fri 18 Dec 2026</span><small id="daysLeft">&nbsp;</small></div>
+    <div class="fact"><b>Registration</b><span>2:00 PM</span><small>Seats are first come</small></div>
+    <div class="fact"><b>Seats</b><span>500 only</span><small>Book online</small></div>
+    <div class="fact"><b>Where</b><span>Shebeen Elkom</span><small>Venue revealed soon</small></div>
+  </div>
+</section>
+
+<div class="eb" id="eb" hidden>
+  <div class="wrap">
+    <p><b>EARLY BIRD · EGP 200</b> until Thursday 10 December, 11:59 PM, or until the first 100 are gone.</p>
+    <div class="cd" id="ebcd" aria-live="off"></div>
+    <a class="js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Book now →</a>
+  </div>
+</div>
+
+<section class="theme">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kick">The theme</div>
+      <p class="big" style="margin-top:16px">Every story<br>has a <span class="r">turn.</span></p>
+    </div>
+    <div class="reveal">
+      <p class="lead">A missed deadline that became a new career. A race lost by one minute and won a year later. A question someone finally asked out loud.</p>
+      <p class="lead">Turning Point is about those moments, and about what we can learn from them. Not motivation for an evening, but ideas you take home and use: how people decide, fall, change course and start again.</p>
+      <div class="pillars">
+        <div><b data-count="14">14</b><span>Speakers</span></div>
+        <div><b data-count="3">3</b><span>Sessions</span></div>
+        <div><b data-count="500">500</b><span>Seats</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="speakers" id="speakers">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="kick">The line-up</div><h2 class="h2">Who turns <span class="r">next?</span></h2></div>
+      <p>A new speaker steps out of the shadows every few days. Follow along on Instagram and see who joins the stage.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="follow reveal">New reveals on <a href="https://instagram.com/tedxshebeenelkom" target="_blank" rel="noopener noreferrer">@tedxshebeenelkom →</a></div>
+  </div>
+</section>
+
+<section class="tickets" id="tickets">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="kick">Tickets</div><h2 class="h2">Pick your <span class="r">seat.</span></h2></div>
+      <p>One booking form for every ticket. Pay by Vodafone Cash or InstaPay, and your QR ticket arrives by email.</p>
+    </div>
+    <div class="tiers">
+      <article class="tier hot reveal" id="tEarly">
+        <span class="tag">Best price</span>
+        <h3>Early Bird</h3>
+        <div class="price"><b>200</b><span>EGP</span></div>
+        <ul><li>First 100 tickets only</li><li>Until Thu 10 Dec, 11:59 PM</li><li>Your own QR ticket</li></ul>
+        <a class="btn btn-red js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Book Early Bird</a>
+      </article>
+      <article class="tier reveal">
+        <h3>Regular</h3>
+        <div class="price"><b>250</b><span>EGP</span></div>
+        <ul><li>One person</li><li>The full afternoon, all sessions</li><li>Your own QR ticket</li></ul>
+        <a class="btn btn-line js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Book Regular</a>
+      </article>
+      <article class="tier reveal">
+        <span class="tag dark">Save EGP 150</span>
+        <h3>Squad of 4</h3>
+        <div class="price"><b>850</b><span>EGP</span><s>1,000</s></div>
+        <ul><li>Four people, one booking</li><li>Every member gets their own QR</li><li>No need to arrive together</li></ul>
+        <a class="btn btn-line js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Book a Squad</a>
+      </article>
+    </div>
+    <div class="pay reveal">
+      <div class="safe">
+        <div class="lbl">Our only payment number</div>
+        <div class="no"><span>0102 081 4952</span><button class="copy" type="button" data-copy="01020814952">Copy</button></div>
+        <p>Vodafone Cash and InstaPay. We never ask you to pay any other number, and we never take payments by private message.</p>
+      </div>
+      <div class="rules">
+        <span><b>Full refund</b> if the date changes or the event is cancelled.</span>
+        <span><b>Otherwise no refunds,</b> but you can transfer your ticket by name until Tue 15 Dec.</span>
+        <span><b>Unpaid bookings</b> are released after 48 hours.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="kick">How it works</div><h2 class="h2">Four steps to <span class="r">your seat.</span></h2></div>
+      <p>It takes about two minutes. Keep your transaction number ready.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="n">1</div><h3>Pay</h3><p>Transfer the ticket price to 0102 081 4952 by Vodafone Cash or InstaPay. Keep the transaction number.</p></div>
+      <div class="step reveal"><div class="n">2</div><h3>Fill in the form</h3><p>Choose your ticket, then enter your full name, phone, email and the transaction number.</p></div>
+      <div class="step reveal"><div class="n">3</div><h3>Get your QR</h3><p>Once our team confirms your payment, your ticket arrives by email within 24 hours. Check your spam folder too.</p></div>
+      <div class="step reveal"><div class="n">4</div><h3>Show it at the door</h3><p>Scan your QR from your phone, get your wristband and find your seat.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="day">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kick">The day</div>
+      <h2 class="h2" style="margin-top:14px">One <span class="r">afternoon.</span></h2>
+      <p class="lead" style="margin-top:18px">Three sessions of talks with two breaks in between. Come early: seats are first come, first seated.</p>
+    </div>
+    <ol class="tl reveal">
+      <li class="k"><strong>2:00 PM</strong><span>Registration · wristbands and seats</span></li>
+      <li><strong>Session 1</strong><span>The first talks</span></li>
+      <li><strong>Break</strong><span>Stretch, talk, meet people</span></li>
+      <li><strong>Session 2</strong><span>Talks continue</span></li>
+      <li><strong>Coffee break</strong><span>The longer break</span></li>
+      <li><strong>Session 3</strong><span>The final talks</span></li>
+      <li class="k"><strong>Closing</strong><span>Thank-yous and the group photo</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="kick reveal">FAQ</div>
+    <h2 class="h2 reveal" style="margin-top:14px">Good <span class="r">questions.</span></h2>
+    <details><summary>How do I pay?</summary><p>By Vodafone Cash or InstaPay to 0102 081 4952, our only payment number. Enter your transaction number in the booking form so we can match your payment. We never take cash, and we never ask you to pay by private message.</p></details>
+    <details><summary>When do I receive my ticket?</summary><p>Our team checks payments every day. As soon as yours is confirmed, your QR ticket is emailed to you, usually within 24 hours. If you don't see it, check your spam folder, then message us on WhatsApp.</p></details>
+    <details><summary>How does the Squad of 4 work?</summary><p>One person books for four people at EGP 850 instead of 1,000, and enters everyone's names and emails. Each member gets their own QR ticket, so you don't have to arrive together.</p></details>
+    <details><summary>Can I get a refund or give my ticket to someone else?</summary><p>If the event date changes or the event is cancelled, you get a full refund to the same number you paid from. Otherwise tickets are not refundable, but you can transfer yours to another person by name until Tuesday 15 December. Message us on WhatsApp with your ticket code and the new person's details.</p></details>
+    <details><summary>What if I book and don't pay?</summary><p>Your seat is held for 48 hours. After that, unpaid bookings are released to other people.</p></details>
+    <details><summary>Where exactly is the event?</summary><p>In Shebeen Elkom. We'll announce the venue very soon on this page and on Instagram, and every ticket holder will get it by WhatsApp message as soon as it's confirmed, well before the day.</p></details>
+    <details><summary>What should I bring?</summary><p>Your QR ticket on your phone (a screenshot works) and a charged battery. Registration opens at 2:00 PM. Seats are first come, first seated, so arrive early.</p></details>
+    <details><summary>What is TEDx?</summary><p>TEDx events are local, independently organized events that bring people together to share ideas in the spirit of TED. TEDxShebeenElkom is run by a team of volunteers and operates under a free license from TED.</p></details>
+    <details><summary>Problem with your booking?</summary><p>Message us on WhatsApp at <a href="https://wa.me/201556114665" target="_blank" rel="noopener noreferrer">0155 611 4665</a> with your name and transaction number, or on Instagram <a href="https://instagram.com/tedxshebeenelkom" target="_blank" rel="noopener noreferrer">@tedxshebeenelkom</a>.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <svg viewBox="0 0 600 600" aria-hidden="true" id="farcs"></svg>
+  <div class="wrap" style="position:relative">
+    <h2 class="h2 reveal">IT'S YOUR<br>TURN.</h2>
+    <p class="reveal">Friday 18 December 2026 · Shebeen Elkom · Registration 2:00 PM</p>
+    <a class="btn js-form reveal" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Get your ticket <span class="arr">→</span></a>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <div><h4>About TEDx, x = independently organized event</h4><p>In the spirit of ideas worth spreading, TEDx is a program of local, self-organized events that bring people together to share a TED-like experience. At a TEDx event, TED Talks video and live speakers combine to spark deep discussion and connection. These local, self-organized events are branded TEDx, where x = independently organized TED event. The TED Conference provides general guidance for the TEDx program, but individual TEDx events are self-organized (subject to certain rules and regulations).</p></div>
+    <div><h4>About TED</h4><p>TED is a nonprofit devoted to spreading ideas, usually in the form of short, powerful talks. TED began in 1984 as a conference where Technology, Entertainment and Design converged, and today covers almost all topics, from science to business to global issues. Learn more at <a href="https://www.ted.com/tedx" target="_blank" rel="noopener noreferrer">ted.com/tedx</a>.</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo w" href="#top" aria-label="TEDxShebeenElkom" style="--cap:16px">
+      <svg viewBox="0 0 1005 293" aria-hidden="true"><path fill="#EB0028" fill-rule="evenodd" d="M0,0 H262 V72 H180 V293 H80 V72 H0 Z M272,0 H522 V72 H365 V112 H505 V183 H365 V221 H522 V293 H272 Z M538,0 H682 C772,0 824,58 824,146.5 C824,235 772,293 682,293 H538 Z M628,72 H672 C714,72 735,99 735,146.5 C735,194 714,221 672,221 H628 Z"/><path fill="#EB0028" d="M842,0 H901 L1005,183 H946 Z M946,0 H1005 L901,183 H842 Z"/></svg>
+      <span>ShebeenElkom</span>
+    </a>
+    <nav>
+      <a href="https://instagram.com/tedxshebeenelkom" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://wa.me/201556114665" target="_blank" rel="noopener noreferrer">WhatsApp support</a>
+      <a class="js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Tickets</a>
+    </nav>
+    <small>This independent TEDx event is operated under license from TED.</small>
+  </div>
+</footer>
+
+<div class="mcta" id="mcta"><a class="btn btn-red js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Get your ticket <span class="arr">→</span></a></div>
+
+<script src="speakers.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
