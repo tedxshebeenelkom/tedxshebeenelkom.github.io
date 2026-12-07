@@ -55,6 +55,13 @@ window.SPEAKERS = [
     photo: "assets/06-sham-al-zahabi.webp",
     cutout: true
   }
+     ,{
+    num: "07",
+    name: "Mera Rushdi",
+    title: "ICF-Certified Life Coach, Psychological Counselor & Author",
+    photo: "assets/07-mera-rushdi.webp",
+    cutout: true
+  }
 ];
 
 /* Total number of speaker slots shown on the page. */
