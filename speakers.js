@@ -62,6 +62,13 @@ window.SPEAKERS = [
     photo: "assets/07-mera-rushdi.webp",
     cutout: true
   }
+     ,{
+    num: "08",
+    name: "Ahmed Khalifa",
+    title: "Founder & Content Creator · CEO of Social Month Media",
+    photo: "assets/08-ahmed-khalifa.webp",
+    cutout: true
+  }
 ];
 
 /* Total number of speaker slots shown on the page. */
