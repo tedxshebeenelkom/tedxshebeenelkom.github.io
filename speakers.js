@@ -69,6 +69,13 @@ window.SPEAKERS = [
     photo: "assets/08-ahmed-khalifa.webp",
     cutout: true
   }
+     ,{
+    num: "09",
+    name: "Nesma Kamal",
+    title: "Mental Health Therapist & Content Creator",
+    photo: "assets/09-nesma-kamal.webp",
+    cutout: true
+  }
 ];
 
 /* Total number of speaker slots shown on the page. */
