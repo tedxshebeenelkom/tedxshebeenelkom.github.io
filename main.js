@@ -4,7 +4,7 @@
   document.body.classList.remove('noscript');
 
   var FORM = 'https://forms.gle/R341bh9LF6iWYGzs9';
-  var EVENT = new Date('2026-12-18T14:00:00+02:00');
+  var EVENT = new Date('2026-12-18T13:00:00+02:00');
   var EB_END = new Date('2026-12-10T23:59:59+02:00');
 
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
