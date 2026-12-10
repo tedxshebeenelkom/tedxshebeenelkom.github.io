@@ -76,6 +76,13 @@ window.SPEAKERS = [
     photo: "assets/09-nesma-kamal.webp",
     cutout: true
   }
+     ,{
+    num: "10",
+    name: "Dr. Ahmed Monir",
+    title: "Chairman of LGA Group · Physician · Healthcare Entrepreneur",
+    photo: "assets/10-ahmed-monir.webp",
+    cutout: true
+  }
 ];
 
 /* Total number of speaker slots shown on the page. */
