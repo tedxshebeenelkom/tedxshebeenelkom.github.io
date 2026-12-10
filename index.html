@@ -247,7 +247,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* partners */
 .partners{background:var(--soft);padding-block:clamp(64px,8vw,104px)}
-.pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
+.pgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:40px}
 @media (max-width:1020px){.pgrid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:860px){.pgrid{grid-template-columns:repeat(2,1fr);gap:12px}.pgrid .pcard:last-child:nth-child(odd){grid-column:span 2;justify-self:center;width:calc(50% - 6px)}}
 .pcard{border-radius:18px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 18px 40px -28px rgba(17,17,17,.5);border:1px solid var(--line);transition:transform .25s ease,box-shadow .25s ease;background:#fff;min-width:0}
@@ -476,16 +476,17 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
 
 <section class="partners" id="partners">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="sec-head reveal" style="margin-bottom:0">
       <div><div class="kick">Our partners</div><h2 class="h2">Backing the <span class="r">turn.</span></h2></div>
       <p>Turning Point is made possible by partners who believe in ideas worth spreading in Shebeen Elkom.</p>
     </div>
     <div class="pgrid reveal">
-      <div class="pcard"><img src="assets/partners/eau.webp" alt="EAU natural drinking water" width="900" height="600" decoding="async"></div>
-      <div class="pcard"><img src="assets/partners/panda.webp" alt="Panda" width="900" height="600" decoding="async"></div>
-      <div class="pcard"><img src="assets/partners/instant.webp" alt="Instant" width="900" height="600" decoding="async"></div>
-      <div class="pcard"><img src="assets/partners/elsheikh.webp" alt="Elsheikh Studio" width="900" height="600" decoding="async"></div>
-      <div class="pcard"><img src="assets/partners/novy.webp" alt="Novy Torta" width="900" height="600" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/eau.webp" alt="EAU natural drinking water" width="900" height="600" loading="lazy" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/panda.webp" alt="Panda" width="900" height="600" loading="lazy" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/pulse.webp" alt="Pulse Scrubs" width="900" height="600" loading="lazy" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/instant.webp" alt="Instant" width="900" height="600" loading="lazy" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/elsheikh.webp" alt="Elsheikh Studio" width="900" height="600" loading="lazy" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/novy.webp" alt="Novy Torta" width="900" height="600" loading="lazy" decoding="async"></div>
     </div>
   </div>
 </section>
