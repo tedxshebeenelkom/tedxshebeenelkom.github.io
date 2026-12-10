@@ -72,6 +72,26 @@
   var b = el('a', 'btn js-form', 'Get your ticket →'); b.href = FORM; b.target = '_blank'; b.rel = 'noopener noreferrer';
   cta.appendChild(b); grid.appendChild(cta);
 
+  /* host: shown when speakers.js defines window.HOST */
+  var H = window.HOST;
+  if (H && H.name && SAFE_PHOTO.test(String(H.photo || ''))) {
+    var st = document.createElement('style');
+    st.textContent = '.host{margin-top:18px;display:flex;align-items:center;gap:clamp(18px,4vw,40px);background:var(--night);color:#fff;border-radius:22px;padding:22px clamp(18px,4vw,36px);overflow:hidden;position:relative}' +
+      '.host .hp{flex:0 0 auto;width:clamp(110px,18vw,170px);aspect-ratio:1;border-radius:50%;background:var(--red);overflow:hidden;position:relative}' +
+      '.host .hp img{position:absolute;left:6%;bottom:0;width:88%;height:auto}' +
+      '.host .kick{color:var(--red)}.host h3{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(28px,4vw,46px);margin:10px 0 8px}' +
+      '.host p{color:#bdb7b7;font-size:15px;max-width:52ch}';
+    document.head.appendChild(st);
+    var hc = el('div', 'host reveal'), hp = el('div', 'hp'), hi = el('img');
+    hi.src = H.photo; hi.alt = H.name; hi.decoding = 'async'; hp.appendChild(hi);
+    var ht = el('div'); ht.style.minWidth = '0';
+    ht.appendChild(el('div', 'kick', 'Your host'));
+    ht.appendChild(el('h3', null, H.name));
+    ht.appendChild(el('p', null, H.title || ''));
+    hc.appendChild(hp); hc.appendChild(ht);
+    grid.parentNode.insertBefore(hc, grid.nextSibling);
+  }
+
   /* countdowns */
   var eb = document.getElementById('eb'), ebcd = document.getElementById('ebcd'), tEarly = document.getElementById('tEarly'), days = document.getElementById('daysLeft');
   function box(t) { return el('span', null, t); }
@@ -80,12 +100,12 @@
     var d = Math.ceil((EVENT - now) / 864e5);
     if (days) days.textContent = d > 1 ? d + ' days to go' : d === 1 ? 'Tomorrow' : (now < new Date(EVENT.getTime() + 8 * 36e5) ? 'Today' : 'Thank you for coming');
     var left = EB_END - now;
-    if (left > 0) {
+    if (left > 0 && eb && ebcd) {
       eb.hidden = false;
       var dd = Math.floor(left / 864e5), hh = Math.floor(left / 36e5) % 24, mm = Math.floor(left / 6e4) % 60, ss = Math.floor(left / 1e3) % 60;
       ebcd.replaceChildren(box(dd + 'd'), box(pad(hh) + 'h'), box(pad(mm) + 'm'), box(pad(ss) + 's'));
     } else {
-      eb.hidden = true;
+      if (eb) eb.hidden = true;
       if (tEarly && !tEarly.classList.contains('off')) {
         tEarly.classList.add('off'); tEarly.classList.remove('hot');
         var tg = tEarly.querySelector('.tag'); if (tg) tg.textContent = 'Closed';
