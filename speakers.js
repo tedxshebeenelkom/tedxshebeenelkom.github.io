@@ -76,7 +76,7 @@ window.SPEAKERS = [
     photo: "assets/09-nesma-kamal.webp",
     cutout: true
   }
-     ,{
+      ,{
     num: "10",
     name: "Dr. Ahmed Monir",
     title: "Chairman of LGA Group · Physician · Healthcare Entrepreneur",
