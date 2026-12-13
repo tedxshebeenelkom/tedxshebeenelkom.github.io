@@ -82,8 +82,22 @@ window.SPEAKERS = [
     title: "Chairman of LGA Group · Physician · Healthcare Entrepreneur",
     photo: "assets/10-ahmed-monir.webp",
     cutout: true
+  },
+  {
+    num: "11",
+    name: "Mohammed Fathy",
+    title: "Head of Cybersecurity & Ethical Hacker",
+    photo: "assets/11-mohammed-fathy.webp",
+    cutout: true
+  },
+  {
+    num: "12",
+    name: "Haneen El-Shater",
+    title: "Singer · X Factor Arabia winner · Live closing performance",
+    photo: "assets/12-haneen-el-shater.webp",
+    cutout: true
   }
 ];
 
 /* Total number of speaker slots shown on the page. */
-window.TOTAL_SPEAKERS = 14;
+window.TOTAL_SPEAKERS = 12;

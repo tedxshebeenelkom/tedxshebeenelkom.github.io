@@ -4,7 +4,7 @@
   document.body.classList.remove('noscript');
 
   var FORM = 'https://forms.gle/R341bh9LF6iWYGzs9';
-  var EVENT = new Date('2026-12-18T13:00:00+02:00');
+  var EVENT = new Date('2026-12-18T10:30:00+02:00');
   var EB_END = new Date('2026-12-10T23:59:59+02:00');
 
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
@@ -29,7 +29,7 @@
   /* marquee: the line is written twice so the loop is seamless */
   var track = document.getElementById('track');
   if (track) {
-    var words = [['Turning Point', 0], ['18 · 12 · 2026', 1], ['14 speakers', 0], ['500 seats', 1], ['Shebeen Elkom', 0], ["It's your turn", 1], ['Ideas worth spreading', 0]];
+    var words = [['Turning Point', 0], ['18 · 12 · 2026', 1], ['12 speakers', 0], ['500 seats', 1], ['Shebeen Elkom', 0], ["It's your turn", 1], ['Ideas worth spreading', 0]];
     for (var k = 0; k < 2; k++) {
       var line = el('span');
       words.forEach(function (w) {
