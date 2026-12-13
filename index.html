@@ -185,7 +185,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media (max-width:420px){.card .tx{padding:12px 12px 16px}.card p{font-size:12px}.card.cta{padding:22px}}
 
 /* tickets */
-.tiers{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;align-items:stretch}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
 @media (max-width:860px){.tiers{grid-template-columns:1fr}}
 .tier{border:1.5px solid var(--line);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;gap:14px;position:relative;background:#fff;min-width:0;transition:transform .2s ease,box-shadow .2s ease}
 .tier:hover{transform:translateY(-4px);box-shadow:0 24px 46px -30px rgba(17,17,17,.4)}
@@ -396,11 +396,18 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
     </div>
     <div class="tiers">
       <article class="tier hot reveal">
-        <span class="tag">One price</span>
+        <span class="tag">Solo</span>
         <h3>Ticket</h3>
         <div class="price"><b>200</b><span>EGP</span></div>
         <ul><li>One person</li><li>The full day, all sessions</li><li>Your own QR ticket</li></ul>
         <a class="btn btn-red js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Book a ticket</a>
+      </article>
+      <article class="tier reveal">
+        <span class="tag dark">2nd seat half price</span>
+        <h3>Duo</h3>
+        <div class="price"><b>300</b><span>EGP</span><s>400</s></div>
+        <ul><li>Two people, one booking</li><li>Each of you gets a QR</li><li>Bring your person</li></ul>
+        <a class="btn btn-line js-form" href="https://forms.gle/R341bh9LF6iWYGzs9" target="_blank" rel="noopener noreferrer">Book a Duo</a>
       </article>
       <article class="tier reveal">
         <span class="tag dark">4th seat free</span>
@@ -455,8 +462,8 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
       <div class="pcard"><img src="assets/partners/novy.webp" alt="Novy Torta" width="900" height="600" loading="lazy" decoding="async"></div>
       <div class="pcard"><img src="assets/partners/nbe.webp" alt="National Bank of Egypt" width="900" height="600" loading="lazy" decoding="async"></div>
       <div class="pcard"><img src="assets/partners/v7.webp" alt="V7 Vitamin Sparkling Drink" width="900" height="600" loading="lazy" decoding="async"></div>
-      <div class="pcard"><img src="assets/partners/shawermaker.webp" alt="Shawermaker" width="900" height="600" loading="lazy" decoding="async"></div>
-      <div class="pcard"><img src="assets/partners/newlogo.webp" alt="Partner logo" width="900" height="600" loading="lazy" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/shawermaker.webp" alt="Shawermaker restaurant" width="900" height="600" loading="lazy" decoding="async"></div>
+      <div class="pcard"><img src="assets/partners/orabi.webp" alt="Orabi restaurant" width="900" height="600" loading="lazy" decoding="async"></div>
     </div>
   </div>
 </section>
@@ -467,6 +474,7 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
     <h2 class="h2 reveal" style="margin-top:14px">Good <span class="r">questions.</span></h2>
     <details><summary>How do I pay?</summary><p>By Vodafone Cash or InstaPay to 0102 081 4952, our only payment number. Enter your transaction number in the booking form so we can match your payment. We never take cash, and we never ask you to pay by private message.</p></details>
     <details><summary>When do I receive my ticket?</summary><p>Our team checks payments every day. As soon as yours is confirmed, your QR ticket is emailed to you, usually within 24 hours. If you don't see it, check your spam folder, then message us on WhatsApp.</p></details>
+    <details><summary>How does the Duo work?</summary><p>One person books two seats for EGP 300 instead of 400, so the second seat is half price, and enters both names and emails. Each of you gets your own QR ticket.</p></details>
     <details><summary>How does the Squad of 4 work?</summary><p>One person books for four people at EGP 600 instead of 800, so the fourth seat is free, and enters everyone's names and emails. Each member gets their own QR ticket, so you don't have to arrive together.</p></details>
     <details><summary>Can I get a refund or give my ticket to someone else?</summary><p>If the event date changes or the event is cancelled, you get a full refund to the same number you paid from. Otherwise tickets are not refundable, but you can transfer yours to another person by name until Tuesday 15 December. Message us on WhatsApp with your ticket code and the new person's details.</p></details>
     <details><summary>What if I book and don't pay?</summary><p>Your seat is held for 48 hours. After that, unpaid bookings are released to other people.</p></details>
