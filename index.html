@@ -217,6 +217,24 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .copy:hover{background:var(--ink);color:#fff}
 
 /* steps */
+.prog{background:var(--night);color:#fff}
+.prog .sec-head p{color:#cfc9c9}
+.prog .pre{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.prog .pre div{border:1px solid #2b2b2b;border-radius:999px;padding:10px 18px;font-size:15px;color:#cfc9c9;font-weight:600}
+.prog .pre b{color:#fff;font-weight:800;margin-right:8px;font-variant-numeric:tabular-nums}
+.sess{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+@media (max-width:900px){.sess{grid-template-columns:1fr}}
+.ses{border:1px solid #2b2b2b;border-radius:22px;padding:26px 24px;background:#151515;min-width:0}
+.ses .k{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.ses h3{font-size:28px;font-weight:900;letter-spacing:-.035em;line-height:1.05;margin:6px 0 14px}
+.ses ol{list-style:none}
+.ses li{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:12px 0;border-top:1px solid #262626;align-items:baseline}
+.ses time{font-weight:800;font-variant-numeric:tabular-nums}
+.ses li b{font-weight:800;font-size:16px}
+.ses li span{display:block;color:#9a9494;font-size:13px;line-height:1.4;margin-top:2px}
+.ses li.live b{color:var(--red)}
+.ses .brk{margin-top:12px;padding:12px 14px;border-radius:14px;background:#1f1f1f;color:#cfc9c9;font-size:14px;font-weight:600;line-height:1.55}
+.ses .brk b{color:#fff;font-variant-numeric:tabular-nums}
 .how{background:var(--night);color:#fff}
 .how .h2{color:#fff}
 .how .sec-head p{color:#bdb7b7}
@@ -317,6 +335,7 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
     </a>
     <ul>
       <li><a href="#speakers">Speakers</a></li>
+      <li><a href="#programme">Programme</a></li>
       <li><a href="#tickets">Tickets</a></li>
       <li><a href="#how">How it works</a></li>
       <li><a href="#partners">Partners</a></li>
@@ -385,6 +404,21 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
     </div>
     <div class="grid" id="grid"></div>
     <div class="follow reveal">New reveals on <a href="https://instagram.com/tedxshebeenelkom" target="_blank" rel="noopener noreferrer">@tedxshebeenelkom →</a></div>
+  </div>
+</section>
+
+<section class="prog" id="programme">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="kick">The programme</div><h2 class="h2">The day, turn <span class="r">by turn.</span></h2></div>
+      <p>Three sessions, eleven talks and a live closing. We break for Friday prayer and finish around 5:10 PM.</p>
+    </div>
+    <div class="pre reveal"><div><b>10:00 AM</b>Registration</div><div><b>10:30 AM</b>Opening with your host Afnan Jamal</div></div>
+    <div class="sess">
+      <article class="ses reveal"><div class="k">Session 01</div><h3>The Spark</h3><ol><li><time>10:40</time><div><b>Amany Khalil</b><span>Endurance athlete</span></div></li><li><time>11:00</time><div><b>Ahmed Sami</b><span>Novelist &amp; content creator</span></div></li></ol><div class="brk"><b>11:20</b> Friday prayer break<br><b>12:45</b> Partners, booths &amp; coffee</div></article>
+      <article class="ses reveal"><div class="k">Session 02</div><h3>Inside the Turn</h3><ol><li><time>1:15</time><div><b>Mohammed Fathy</b><span>Cybersecurity &amp; ethical hacking</span></div></li><li><time>1:35</time><div><b>Menna Allah Nasser</b><span>Content creator &amp; pharmacy student</span></div></li><li><time>1:55</time><div><b>Sham Al-Zahabi</b><span>Chemist, pianist &amp; music producer</span></div></li><li><time>2:15</time><div><b>Ahmed Khalifa</b><span>Founder &amp; content creator</span></div></li><li><time>2:35</time><div><b>Nesma Kamal</b><span>Mental health therapist</span></div></li></ol><div class="brk"><b>2:55</b> Coffee &amp; Asr break</div></article>
+      <article class="ses reveal"><div class="k">Session 03</div><h3>The Comeback</h3><ol><li><time>3:15</time><div><b>Yasmin El-Sheikh</b><span>Talent acquisition leader</span></div></li><li><time>3:35</time><div><b>Mera Rushdi</b><span>Life coach &amp; author</span></div></li><li><time>3:55</time><div><b>Hala Haytham</b><span>Marketing &amp; personal branding</span></div></li><li><time>4:15</time><div><b>Dr. Ahmed Monir</b><span>Physician &amp; healthcare entrepreneur</span></div></li><li class="live"><time>4:35</time><div><b>Haneen El-Shater</b><span>Live closing performance</span></div></li></ol><div class="brk"><b>4:55</b> Closing &amp; group photo</div></article>
+    </div>
   </div>
 </section>
 
@@ -472,6 +506,7 @@ footer small{display:block;width:100%;font-size:12px;color:#8d8787;margin-top:8p
     <details><summary>What if I book and don't pay?</summary><p>Your seat is held for 48 hours. After that, unpaid bookings are released to other people.</p></details>
     <details><summary>Where exactly is the event?</summary><p>At Evento Hall in Shebeen Elkom. <a href="https://maps.app.goo.gl/dCtbYi9xmybPmM4L6" target="_blank" rel="noopener noreferrer" style="color:var(--red);font-weight:800;text-decoration:none">Open the location in Google Maps →</a> Registration opens at 10:00 AM.</p></details>
     <details><summary>What should I bring?</summary><p>Your QR ticket on your phone (a screenshot works) and a charged battery. Registration opens at 10:00 AM. Seats are first come, first seated, so arrive early.</p></details>
+    <details><summary>What time does it end?</summary><p>Around 5:10 PM. The first talk starts at 10:40 AM, and there is a long break for Friday prayer from 11:20 AM, with the partners' booths and coffee from 12:45 PM. Keep your wristband: it is your pass back in.</p></details>
     <details><summary>What is TEDx?</summary><p>TEDx events are local, independently organized events that bring people together to share ideas in the spirit of TED. TEDxShebeenElkom is run by a team of volunteers and operates under a free license from TED.</p></details>
     <details><summary>Problem with your booking?</summary><p>Message us on WhatsApp at <a href="https://wa.me/201037024819" target="_blank" rel="noopener noreferrer">0103 702 4819</a> with your name and transaction number, or on Instagram <a href="https://instagram.com/tedxshebeenelkom" target="_blank" rel="noopener noreferrer">@tedxshebeenelkom</a>.</p></details>
   </div>
