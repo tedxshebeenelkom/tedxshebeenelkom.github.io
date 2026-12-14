@@ -101,3 +101,10 @@ window.SPEAKERS = [
 
 /* Total number of speaker slots shown on the page. */
 window.TOTAL_SPEAKERS = 12;
+
+/* The host card under the speakers (photo with the background removed). */
+window.HOST = {
+  name: "Afnan Jamal",
+  title: "Storyteller · Your host for the day · El-Rawi Award winner",
+  photo: "assets/host-afnan.webp"
+};
